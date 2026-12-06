@@ -1,0 +1,11 @@
+{
+  "name": "TrainLog Fitness Tracker",
+  "short_name": "TrainLog",
+  "description": "Track workouts, progress, and fitness community activity.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": [{"src":"./trainlog-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
